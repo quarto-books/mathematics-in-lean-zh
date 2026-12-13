@@ -1,0 +1,9 @@
+# Quarto build & cache
+/_book/
+/.quarto/
+
+# OS / Editor
+.DS_Store
+*.swp
+
+**/*.quarto_ipynb
